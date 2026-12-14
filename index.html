@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БГУ ФСК — Твой путь к успеху</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        body { background: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); }
+        .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+        .chart-bar { transition: width 1.5s ease-in-out; }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-500 rounded-full filter blur-[120px] opacity-20 animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-indigo-500 rounded-full filter blur-[120px] opacity-20 animate-pulse"></div>
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 animate__animated animate__fadeInDown">
+            БГУ ФСК — Лучший факультет в Беларуси 🇧🇾
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-400 max-w-2xl mb-10 animate__animated animate__fadeInUp">
+            Узнайте, почему стоит выбрать именно нас, какие перспективы открываются перед студентами и как прийти к финансовому успеху 💰
+        </p>
+        
+            Исследовать возможности ↓
+        
+    </section>
+
+    <!-- Why Study Here Section -->
+    <section id="details" class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-4xl font-bold text-center mb-16">Почему стоит учиться здесь? 🎓</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-3xl card-hover">
+                <div class="text-4xl mb-4">🚀</div>
+                <h3 class="text-2xl font-bold mb-3">Передовые знания</h3>
+                <p class="text-slate-400">Актуальные программы, которые готовят вас к реалиям современного рынка.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover">
+                <div class="text-4xl mb-4">🤝</div>
+                <h3 class="text-2xl font-bold mb-3">Нетворкинг</h3>
+                <p class="text-slate-400">Связи с лидерами индустрии и единомышленниками, которые помогут в карьере.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl card-hover">
+                <div class="text-4xl mb-4">🏆</div>
+                <h3 class="text-2xl font-bold mb-3">Престиж</h3>
+                <p class="text-slate-400">Диплом БГУ ФСК — это знак качества, который открывает любые двери.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Infographic Section -->
+    <section class="py-20 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Перспективы и Доходы 📈</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex justify-between mb-2">
+                            Стартовая зарплата
+                            Высокая
+                        </div>
+                        <div class="w-full bg-slate-700 h-4 rounded-full overflow-hidden">
+                            <div class="chart-bar bg-blue-500 h-full" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex justify-between mb-2">
+                            Карьерный рост
+                            Стремительный
+                        </div>
+                        <div class="w-full bg-slate-700 h-4 rounded-full overflow-hidden">
+                            <div class="chart-bar bg-indigo-500 h-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex justify-between mb-2">
+                            Потенциал дохода
+                            Максимальный
+                        </div>
+                        <div class="w-full bg-slate-700 h-4 rounded-full overflow-hidden">
+                            <div class="chart-bar bg-green-500 h-full" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass p-10 rounded-3xl text-center border-2 border-blue-500/30">
+                    <div class="text-6xl mb-6">💎</div>
+                    <h3 class="text-3xl font-bold mb-4">Финансовая Свобода</h3>
+                    <p class="text-slate-400 text-lg">
+                        После выпуска перед вами открываются возможности зарабатывать много-много денег, занимая топовые позиции в крупнейших компаниях или создавая собственный бизнес.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-slate-500 border-t border-slate-800">
+        <p>© 2024 БГУ ФСК — Твой билет в успешное будущее ✨</p>
+    </footer>
+
+</body>
+</html>
